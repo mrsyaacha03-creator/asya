@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bluebell Boutique | Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span> bluebell<span>.</span></a>
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#catalog">Katalog</a>
+      <a href="#about">Tentang</a>
+    </nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Buka keranjang">
+      <span>Keranjang</span><span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW COLLECTION · 2026</p>
+        <h1>Find your style,<br><em>feel the beauty.</em></h1>
+        <p class="hero-desc">Pilihan fashion minimalis dengan sentuhan warna lembut untuk menemani setiap harimu.</p>
+        <a class="primary-btn" href="#catalog">Jelajahi koleksi <span>↗</span></a>
+        <div class="hero-note"><span class="tiny-line"></span> Simple pieces, timeless moments.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Koleksi fashion Bluebell">
+        <div class="floating-tag"><span>✦</span> Soft & timeless<br><small>Everyday collection</small></div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Our collection</h2></div>
+        <p>Temukan pakaian favoritmu<br>dan ciptakan gayamu sendiri.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="Atasan">Atasan</button>
+        <button class="filter" data-filter="Bawahan">Bawahan</button>
+        <button class="filter" data-filter="Dress">Dress</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-icon">✿</div>
+      <div><p class="eyebrow">A LITTLE NOTE</p><h2>Feel good in<br><em>what you wear.</em></h2></div>
+      <p>Bluebell Boutique percaya bahwa gaya terbaik adalah gaya yang membuatmu nyaman menjadi diri sendiri. Pilih potongan sederhana, warna lembut, dan detail yang istimewa.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">B</span> bluebell<span>.</span></a><p>© 2026 Bluebell Boutique · Made with care</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Keranjang belanja">
+    <div class="cart-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Keranjang</h2></div><button class="close-cart" id="closeCart" aria-label="Tutup">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Keranjangmu masih kosong ♡</p></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Lanjutkan pesanan <span>↗</span></button>
+      <small>Pesanan demo — belum terhubung ke pembayaran.</small>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
